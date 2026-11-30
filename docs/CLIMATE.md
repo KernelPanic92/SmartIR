@@ -1110,8 +1110,3 @@ Contributing to your own code files is welcome. However, we do not accept incomp
 | Code                               | Supported Models | Controller |
 | ---------------------------------- | ---------------- | ---------- |
 | [9021](../codes/climate/9021.json) | WI12H<br/>AYWI12H | Broadlink  |
-
-The WI-12H codes cover power, operation mode (auto, cool, heat, dry, fan_only),
-fan mode (auto, low, mid, high, eco) and target temperature (17-30 °C). Swing
-is not supported: the remote exposes the vane only as a relative toggle key,
-so the codebook does not declare `swingModes` and no swing control is created.
